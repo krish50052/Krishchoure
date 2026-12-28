@@ -1,8 +1,8 @@
 # Ink Portfolio
 
-[Visit Krrish Choure’s portfolio](https://ink-portfolio-cyan.vercel.app/)
+[Visit Krrish Choure’s portfolio](https://krrish-choure.vercel.app/)
 
-A fountain pen writes the opening signature, traces a path through four stages of development and checks off six projects. Scroll back to unwind the drawing.
+A fountain pen writes the opening signature, traces a path through four stages of development and checks off twelve projects. Scroll back to unwind the drawing.
 
 ![Krrish Choure's handwritten portfolio](docs/preview.jpg)
 
@@ -18,13 +18,26 @@ Open [index.html](index.html) directly in a browser. The site uses plain HTML, C
 
 Find the first script in [index.html](index.html). Edit `ME` for the introduction, contact details and links. **Replace `hello@yourname.example` in `ME.email` before using email for enquiries.** GitHub and LinkedIn are live contact options.
 
-Edit `SKILLS` and `STEPS` for the biography and process. To change a project, drop a 960 × 600 JPG or SVG into `assets/work/` and update its entry in `WORK`. Each item has an `id`, `name`, short `line`, `link`, relative `image` path and `demo: false` for real projects.
+Edit `SKILLS` and `STEPS` for the biography and process. To change a project, drop a 960 × 600 JPG or SVG into `assets/work/` and update its entry in `WORK`. Each item has an `id`, GitHub `repo`, `name`, short `line`, `link`, relative `image` path and `demo: false` for real projects.
 
 ## Artwork and deployment
 
 The pen, bottle, cap details and seal use SVG gradients. The signature uses a sampled Catmull–Rom spline and an angled nib on Canvas. Scroll paths are measured again after resizing. The inline SVG ink layer follows the measured document layout.
 
-The project uses screenshots from Testo, Resume Analyzer, Face Recognition and Comet Shoes. Bank Management and Survey System use illustrated project covers. All six link to real projects.
+Each card links to a live site and its repository. The ATM, survey and grayscale tools are browser editions. Resume Analyzer uses local PDF text matching on the hosted site.
+
+- [Pigment Post](https://pigment-post.vercel.app/) · [Source](https://github.com/krish50052/pigment-post)
+- [Orbit Interval](https://orbit-interval.vercel.app/) · [Source](https://github.com/krish50052/orbit-interval)
+- [Split Picnic](https://split-picnic.vercel.app/) · [Source](https://github.com/krish50052/split-picnic)
+- [Testo](https://testo-mock-exams.vercel.app/) · [Source](https://github.com/krish50052/testo)
+- [Resume Analyzer](https://krrish-resume-analyzer.vercel.app/) · [Source](https://github.com/krish50052/Resume_Analyzer)
+- [Comet Shoes](https://comet-shoes.vercel.app/) · [Source](https://github.com/krish50052/Comet-Shoes-Site)
+- [ATM Simulator](https://atm-simulator-krrish.vercel.app/) · [Source](https://github.com/krish50052/Bank_Management_System)
+- [Survey Board](https://krrish-survey-board.vercel.app/) · [Source](https://github.com/krish50052/Survey_System)
+- [Face Recognition Lab](https://face-recognition-lab.vercel.app/) · [Source](https://github.com/krish50052/Face_Recog)
+- [Spotify Player](https://krrish-spotify-player.vercel.app/) · [Source](https://github.com/krish50052/Spotify)
+- [Tic Tac Toe](https://krrish-tic-tac-toe.vercel.app/) · [Source](https://github.com/krish50052/tic_tac_toc)
+- [Commit Metro](https://krrish-commit-metro.vercel.app/) · [Source](https://github.com/krish50052/krish50052)
 
 Vercel serves the repository root as a static site. Push changes to `main` to publish an update. See [vercel.json](vercel.json) for the deployment settings.
 
