@@ -1,0 +1,7 @@
+.git/
+README.md
+docs/
+.gitignore
+.gitattributes
+.vercel/
+.env*

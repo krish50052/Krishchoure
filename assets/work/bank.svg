@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+<rect width="960" height="600" fill="#173937"/>
+<g fill="none" stroke="#7ea886" stroke-opacity=".33" stroke-width="2">
+<circle cx="795" cy="378" r="210"/><circle cx="795" cy="378" r="226"/><circle cx="795" cy="378" r="242"/><circle cx="795" cy="378" r="258"/><circle cx="795" cy="378" r="274"/><circle cx="795" cy="378" r="290"/><circle cx="795" cy="378" r="306"/><circle cx="795" cy="378" r="322"/><circle cx="795" cy="378" r="338"/><circle cx="795" cy="378" r="354"/><circle cx="795" cy="378" r="370"/><circle cx="795" cy="378" r="386"/><circle cx="795" cy="378" r="402"/><circle cx="795" cy="378" r="418"/><circle cx="795" cy="378" r="434"/><circle cx="795" cy="378" r="450"/><circle cx="795" cy="378" r="466"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#f1f2dc">
+<text x="65" y="93" font-size="22" letter-spacing="6">JAVA   /   MYSQL</text>
+<text x="62" y="285" font-size="121" font-family="Georgia,serif">ATM</text>
+<text x="62" y="382" font-size="96" font-style="italic" font-family="Georgia,serif">Simulator</text>
+<path d="M67 496h56m-20 -19 20 19-20 19" stroke="#f7d876" stroke-width="5" fill="none"/>
+<g transform="translate(535 222) rotate(-17)"><rect width="345" height="216" rx="21" fill="#a8caab"/><rect width="345" height="37" y="38" fill="#112521"/><rect x="28" width="200" height="25" y="100" fill="#eee8cf"/></g>
+<g transform="translate(572 209) rotate(12)"><rect width="335" height="215" rx="21" fill="#f8d981"/><rect x="27" y="66" width="54" height="42" rx="8" fill="#d69e46"/><path d="M27 80h20v15H27m54-15H61v15h20M47 66v14M61 66v14M47 94v14m14-14v14" stroke="#f8d981" stroke-width="2" fill="none"/>
+<circle cx="262" cy="46" r="21" fill="#ef6c46"/><circle cx="284" cy="46" r="21" fill="#f39a4a" fill-opacity=".85"/><text fill="#203f39" font-size="26" font-family="monospace" x="27" y="177">••••  ••••  ••••  052</text></g></g></svg>
