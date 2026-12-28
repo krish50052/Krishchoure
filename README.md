@@ -1,6 +1,8 @@
 # Ink Portfolio
 
-Krrish Choure’s one-page portfolio. A fountain pen writes the opening signature, traces a path through four stages of development and checks off six projects. Scroll back to unwind the drawing.
+[Visit Krrish Choure’s portfolio](https://ink-portfolio-cyan.vercel.app/)
+
+A fountain pen writes the opening signature, traces a path through four stages of development and checks off six projects. Scroll back to unwind the drawing.
 
 ![Krrish Choure's handwritten portfolio](docs/preview.jpg)
 
@@ -24,6 +26,6 @@ The pen, bottle, cap details and seal use SVG gradients. The signature uses a sa
 
 The project uses screenshots from Testo, Resume Analyzer, Face Recognition and Comet Shoes. Bank Management and Survey System use illustrated project covers. All six link to real projects.
 
-Vercel can serve the repository root as a static site. The production branch is `main`. See [vercel.json](vercel.json) for the deployment settings.
+Vercel serves the repository root as a static site. Push changes to `main` to publish an update. See [vercel.json](vercel.json) for the deployment settings.
 
 Instrument Serif and Caveat are bundled with their font licenses. Satoshi loads from Fontshare with a system sans-serif fallback. The Ink Portfolio concept and handwriting brief were curated by ui.debbie. Personal use only, not for sale.
