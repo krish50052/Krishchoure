@@ -1,6 +1,6 @@
-# Ink Portfolio
+# Krrish Choure · Developer portfolio
 
-[Visit Krrish Choure’s portfolio](https://krrish-choure.vercel.app/)
+[Open the portfolio](https://krishchoure.vercel.app/) · [GitHub profile](https://github.com/krish50052)
 
 A fountain pen writes the opening signature, traces a path through four stages of development and checks off twelve projects. Scroll back to unwind the drawing.
 
@@ -29,15 +29,15 @@ Each card links to a live site and its repository. The ATM, survey and grayscale
 - [Pigment Post](https://pigment-post.vercel.app/) · [Source](https://github.com/krish50052/pigment-post)
 - [Orbit Interval](https://orbit-interval.vercel.app/) · [Source](https://github.com/krish50052/orbit-interval)
 - [Split Picnic](https://split-picnic.vercel.app/) · [Source](https://github.com/krish50052/split-picnic)
-- [Testo](https://testo-mock-exams.vercel.app/) · [Source](https://github.com/krish50052/testo)
-- [Resume Analyzer](https://krrish-resume-analyzer.vercel.app/) · [Source](https://github.com/krish50052/Resume_Analyzer)
-- [Comet Shoes](https://comet-shoes.vercel.app/) · [Source](https://github.com/krish50052/Comet-Shoes-Site)
-- [ATM Simulator](https://atm-simulator-krrish.vercel.app/) · [Source](https://github.com/krish50052/Bank_Management_System)
-- [Survey Board](https://krrish-survey-board.vercel.app/) · [Source](https://github.com/krish50052/Survey_System)
-- [Face Recognition Lab](https://face-recognition-lab.vercel.app/) · [Source](https://github.com/krish50052/Face_Recog)
-- [Spotify Player](https://krrish-spotify-player.vercel.app/) · [Source](https://github.com/krish50052/Spotify)
-- [Tic Tac Toe](https://krrish-tic-tac-toe.vercel.app/) · [Source](https://github.com/krish50052/tic_tac_toc)
-- [Commit Metro](https://krrish-commit-metro.vercel.app/) · [Source](https://github.com/krish50052/krish50052)
+- [Testo](https://testo-exams.vercel.app/) · [Source](https://github.com/krish50052/testo)
+- [Resume Analyzer](https://krrish-resume-analyzer.vercel.app/) · [Source](https://github.com/krish50052/resume-analyzer)
+- [Comet Shoes](https://comet-shoes.vercel.app/) · [Source](https://github.com/krish50052/comet-shoes)
+- [ATM Simulator](https://practice-atm.vercel.app/) · [Source](https://github.com/krish50052/atm-simulator)
+- [Survey Board](https://surveyboard.vercel.app/) · [Source](https://github.com/krish50052/survey-board)
+- [Face Recognition Lab](https://face-recognition-lab.vercel.app/) · [Source](https://github.com/krish50052/face-recognition-lab)
+- [Spotify](https://krrish-spotify-player.vercel.app/) · [Source](https://github.com/krish50052/spotify)
+- [Tic Tac Toe](https://krrish-tic-tac-toe.vercel.app/) · [Source](https://github.com/krish50052/tic-tac-toe)
+- [Commit Metro](https://commitmetro.vercel.app/) · [Source](https://github.com/krish50052/krish50052)
 
 Vercel serves the repository root as a static site. Push changes to `main` to publish an update. See [vercel.json](vercel.json) for the deployment settings.
 
