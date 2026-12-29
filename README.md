@@ -1,6 +1,6 @@
 # Krrish Choure · Developer portfolio
 
-[Open the portfolio](https://krishchoure.vercel.app/) · [GitHub profile](https://github.com/krish50052)
+[Open the portfolio](https://krishchoure.vercel.app/) · [Email](mailto:krishchoure778@gmail.com) · [GitHub profile](https://github.com/krish50052)
 
 A fountain pen writes the opening signature, traces a path through four stages of development and checks off twelve projects. Scroll back to unwind the drawing.
 
@@ -16,20 +16,20 @@ Open [index.html](index.html) directly in a browser. The site uses plain HTML, C
 
 ## Update the content
 
-Find the first script in [index.html](index.html). Edit `ME` for the introduction, contact details and links. **Replace `hello@yourname.example` in `ME.email` before using email for enquiries.** GitHub and LinkedIn are live contact options.
+Find the first script in [index.html](index.html). Edit `ME` for the introduction, contact details and links. The contact button and footer use the same email address.
 
-Edit `SKILLS` and `STEPS` for the biography and process. To change a project, drop a 960 × 600 JPG or SVG into `assets/work/` and update its entry in `WORK`. Each item has an `id`, GitHub `repo`, `name`, short `line`, `link`, relative `image` path and `demo: false` for real projects.
+Edit `SKILLS` and `STEPS` for the biography and process. To change a project, drop a 1600 × 900 JPG into `assets/work/` and update its entry in `WORK`. Each item has an `id`, GitHub `repo`, `name`, short `line`, `link`, relative `image` path and `demo: false` for real projects.
 
 ## Artwork and deployment
 
 The pen, bottle, cap details and seal use SVG gradients. The signature uses a sampled Catmull–Rom spline and an angled nib on Canvas. Scroll paths are measured again after resizing. The inline SVG ink layer follows the measured document layout.
 
-Each card links to a live site and its repository. The ATM, survey and grayscale tools are browser editions. Resume Analyzer uses local PDF text matching on the hosted site.
+Each card links to a live site. Set the repository field to null for a private project. The ATM, survey and grayscale tools are browser editions. Resume Analyzer uses local PDF text matching on the hosted site.
 
 - [Pigment Post](https://pigment-post.vercel.app/) · [Source](https://github.com/krish50052/pigment-post)
 - [Orbit Interval](https://orbit-interval.vercel.app/) · [Source](https://github.com/krish50052/orbit-interval)
 - [Split Picnic](https://split-picnic.vercel.app/) · [Source](https://github.com/krish50052/split-picnic)
-- [Testo](https://testo-exams.vercel.app/) · [Source](https://github.com/krish50052/testo)
+- [Testo](https://testo-exams.vercel.app/) · Private repository
 - [Resume Analyzer](https://krrish-resume-analyzer.vercel.app/) · [Source](https://github.com/krish50052/resume-analyzer)
 - [Comet Shoes](https://comet-shoes.vercel.app/) · [Source](https://github.com/krish50052/comet-shoes)
 - [ATM Simulator](https://practice-atm.vercel.app/) · [Source](https://github.com/krish50052/atm-simulator)

@@ -123,9 +123,10 @@ h3{font-size:52px;letter-spacing:-.04em;line-height:1.1}
 .photo{display:block;background:#fffdf8;padding:10px;box-shadow:1px 3px 4px #473d2a15,3px 13px 23px #473d2a19;border:1px solid #60523c12;position:relative}
 .photo:after{content:"";position:absolute;left:33%;top:-12px;width:34%;height:29px;transform:rotate(-5deg);background:repeating-linear-gradient(91deg,#e9d7b780,#ecddc48f 2px),#e1cca870;clip-path:polygon(0 2%,100% 0,98% 15%,100% 27%,99% 48%,100% 72%,98% 88%,100% 100%,0 97%,1% 83%,0 59%,2% 52%,0 39%,2% 20%);opacity:.87}
 .card:nth-child(even) .photo:after{transform:rotate(5deg)}
-.photo img{width:100%;display:block;aspect-ratio:1.6;object-fit:cover}
+.photo img{width:100%;height:auto;display:block;aspect-ratio:1600/900;object-fit:contain}
 .card-title{font:600 clamp(29px,2.45vw,39px)/1.1 var(--hand);display:flex;justify-content:space-between;gap:8px;margin:21px 4px 7px;color:var(--ink)}
-.source{display:inline-block;margin:15px 4px 0;font-size:14px;font-weight:600;color:var(--ink);border-bottom:1px solid currentColor;padding:3px 0}.source:hover{color:#92361f}
+.source{display:inline-block;margin:15px 4px 0;font-size:14px;font-weight:600;color:var(--ink);border-bottom:1px solid currentColor;padding:3px 0}.private-source{display:inline-block;margin:15px 4px 0;font-size:14px;color:var(--muted);padding:3px 0}
+.source:hover{color:#92361f}
 .card-title b{font:400 23px Arial,sans-serif}
 .caption{display:block;font-size:16px;margin-left:4px;line-height:1.48;text-wrap:pretty}
 #contact{text-align:center;position:relative;margin:auto;padding:clamp(165px,23vh,270px) 0 clamp(128px,19vh,240px)}
@@ -192,7 +193,7 @@ footer a{font:500 22px var(--hand);color:var(--ink)}
 <button id="skip" class="script">skip intro ↘</button>
 <div class="intro">
  <div class="greeting script"></div>
- <div class="signature"><canvas id="word" role="img" aria-label="portfolio, handwritten"></canvas></div>
+ <div class="signature"><canvas id="word" role="img" aria-label="Krrish Choure, handwritten"></canvas></div>
  <h1 class="reveal"></h1>
  <p class="summary reveal"></p>
  <div class="actions reveal"><a href="#work" class="btn">See my work <span>↓</span></a><a class="btn ghost" href="#contact">Let’s talk <span>↗</span></a></div>
@@ -289,12 +290,12 @@ footer a{font:500 22px var(--hand);color:var(--ink)}
 // Edit the portfolio here. Thumbnails are local, so previews also work offline.
 const ME = {
   name: 'Krrish Choure', role: 'Java full-stack developer',
-  headline: 'I build things that make life simpler.',
-  subline: 'I’m a computer science student exploring machine learning through web apps for students and job seekers.',
+  headline: 'I build tools for students and job seekers.',
+  subline: 'Computer science student at DBATU. My projects include a bilingual exam simulator and a resume checker that runs in your browser.',
   aboutHeading: 'Part developer, part student, always curious.',
   about: 'I study computer science at Dr. Babasaheb Ambedkar Technological University. I built Testo to help students review mock exams in English or Hindi. I also make small tools for everyday tasks, from matching skills in a resume to splitting a bill with friends.',
-  email: 'hello@yourname.example', // PLACEHOLDER: replace with a public inbox.
-  instagram: 'https://www.linkedin.com/in/krrishchoure/', // Main social profile
+  email: 'krishchoure778@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/krrishchoure/', // Main social profile
   github: 'https://github.com/krish50052'
 };
 const SKILLS = ['Java','JavaScript','Python','React','MySQL','AI / ML','Web development'];
@@ -308,7 +309,7 @@ const WORK = [
   {"id":"pigment","name":"Pigment Post","repo":"pigment-post","link":"https://pigment-post.vercel.app/","line":"Build a five-colour palette, lock favourites, and copy the colours as CSS.","image":"assets/work/pigment.jpg","demo":false},
   {"id":"orbit","name":"Orbit Interval","repo":"orbit-interval","link":"https://orbit-interval.vercel.app/","line":"A focus timer with a task list, short breaks and a daily session counter.","image":"assets/work/orbit.jpg","demo":false},
   {"id":"split","name":"Split Picnic","repo":"split-picnic","link":"https://split-picnic.vercel.app/","line":"Split a group bill with a tip and see exactly who covers the last few paise.","image":"assets/work/split.jpg","demo":false},
-  {"id":"testo","name":"Testo","repo":"testo","link":"https://testo-exams.vercel.app/","line":"Practise timed mock exams in English or Hindi and review your answers by section.","image":"assets/work/testo.jpg","demo":false},
+  {"id":"testo","name":"Testo","repo":null,"link":"https://testo-exams.vercel.app/","line":"Practise timed mock exams in English or Hindi and review your answers by section.","image":"assets/work/testo.jpg","demo":false},
   {"id":"resume","name":"Resume Analyzer","repo":"resume-analyzer","link":"https://krrish-resume-analyzer.vercel.app/","line":"Compare a PDF resume with a job description right in your browser.","image":"assets/work/resume.jpg","demo":false},
   {"id":"comet","name":"Comet Shoes","repo":"comet-shoes","link":"https://comet-shoes.vercel.app/","line":"Browse a sneaker storefront, change colourways and select a size in this front-end prototype.","image":"assets/work/comet.jpg","demo":false},
   {"id":"bank","name":"ATM Simulator","repo":"atm-simulator","link":"https://practice-atm.vercel.app/","line":"Practise deposits and withdrawals with a simulated ATM balance.","image":"assets/work/bank.jpg","demo":false},
@@ -371,7 +372,7 @@ const greet=$('.greeting'),pen=$('#pen'),hero=$('#home'),trail=$('#trail'),canva
 const first=ME.name.split(' ')[0].toLowerCase();
 const safe=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function content(){
-  greet.textContent="hi, i'm "+first;
+  greet.textContent="My portfolio";
   $('h1').innerHTML=safe(ME.headline).replace(/(\S+)(\.)$/,'<em>$1</em>$2');
   $('.summary').textContent=ME.role+'. '+ME.subline;
   $('#about h2').textContent=ME.aboutHeading;
@@ -380,12 +381,15 @@ function content(){
   $('#process h2').textContent=STEPS.map(({title},i)=>i?title.toLowerCase():title).join(', ')+'.';
   $('.steps').innerHTML=STEPS.map(({title,line},i)=>
     '<li class="step"><span class="num" aria-hidden="true">'+(i+1)+'</span><div><h3>'+safe(title)+'</h3><p>'+safe(line)+'</p></div><div class="icon" aria-hidden="true"></div></li>').join('');
-  $('.cards').innerHTML=WORK.map((item,i)=>
-    '<article class="card" style="--tilt:'+[-1.6,1.2,-.6][i%3]+'deg"><a class="print" href="'+safe(item.link)+'" target="_blank" rel="noopener noreferrer"><span class="photo"><img width="960" height="600" src="'+safe(item.image)+'" alt="" style="height:auto"></span><span class="card-title">'+safe(item.name)+(item.demo?' · DEMO':'')+'<b aria-hidden="true">↗</b></span><span class="caption">'+safe(item.line)+'</span></a><a class="source" href="'+safe(ME.github+'/'+item.repo)+'" target="_blank" rel="noopener noreferrer" aria-label="View '+safe(item.name)+' source on GitHub">Source on GitHub ↗</a></article>').join('');
+  $('.cards').innerHTML=WORK.map((item,i)=>{
+    const source=item.repo?
+    '<a class="source" href="'+safe(ME.github+'/'+item.repo)+'" target="_blank" rel="noopener noreferrer" aria-label="View '+safe(item.name)+' source on GitHub">Source on GitHub ↗</a>': '<span class="private-source">Private repository</span>';
+    return '<article class="card" style="--tilt:'+[-1.6,1.2,-.6][i%3]+'deg"><a class="print" href="'+safe(item.link)+'" target="_blank" rel="noopener noreferrer"><span class="photo"><img width="1600" height="900" src="'+safe(item.image)+'" alt="" loading="lazy" decoding="async"></span><span class="card-title">'+safe(item.name)+(item.demo?' · DEMO':'')+'<b aria-hidden="true">↗</b></span><span class="caption">'+safe(item.line)+'</span></a>'+source+'</article>';
+  }).join('');
   const mail='mailto:'+ME.email+'?subject='+encodeURIComponent('Hi '+ME.name.split(' ')[0]+' 👋');
   $('#emailButton').href=mail;
   $('#emailButton').innerHTML='say hi to '+safe(first)+' <span>↗</span>';
-  $('.links').innerHTML='<a target="_blank" rel="noopener" href="'+safe(ME.instagram)+'">'+(ME.instagram.includes('linkedin.com')?'LinkedIn':'Instagram')+'</a><a target="_blank" rel="noopener" href="'+safe(ME.github)+'">GitHub</a><a href="'+safe(mail)+'">'+safe(ME.email)+'</a>';
+  $('.links').innerHTML='<a target="_blank" rel="noopener" href="'+safe(ME.linkedin)+'">'+'LinkedIn'+'</a><a target="_blank" rel="noopener" href="'+safe(ME.github)+'">GitHub</a><a href="'+safe(mail)+'">'+safe(ME.email)+'</a>';
   $('footer span').textContent='© '+ME.name+' · written in ink, built in code';
   for(const h of $$('.greeting,h2,h3')){
     const label=h.textContent;
@@ -424,12 +428,12 @@ function samples(data){
   return {list,cost,drawn:-1};
 }
 const strokes=[
-  samples('14,212 40,190 62,140 72,116 69,170 64,232 59,284 66,236 71,176 76,146 96,122 122,119 137,142 131,176 107,197 80,192 98,202 130,200 160,178 180,126 160,121 148,150 154,189 178,203 202,189 208,152 196,124 181,122 195,131 222,124 240,106 246,126 263,117 268,146 266,200 284,196 302,166 316,96 322,44 316,108 313,170 319,198 340,202 358,182 376,128 394,62 392,38 378,42 371,84 369,152 366,222 360,282 374,270 381,236 386,206 404,199 426,182 446,124 426,122 414,150 419,189 442,203 465,189 470,152 459,124 445,122 459,131 486,124 506,96 526,56 528,36 515,36 505,66 502,126 502,182 510,200 530,200 548,180 560,148 566,120 564,162 566,196 584,203 604,186 622,124 602,121 590,150 595,189 618,203 641,189 646,152 635,124 621,122 636,130 668,124 700,112'),
-  samples('296,96 318,92 343,90'),
-  samples('563,85 566,90 569,95'),
-  samples('700,112 726,140 724,180 706,224 640,248 480,258 300,256 150,250 18,246')
+  samples('15,180 28,150 49,82 62,40 57,94 43,157 34,205 46,168 58,139 94,95 118,50 112,81 84,119 56,144 70,143 81,172 95,198 115,192 132,153 137,121 136,138 147,135 157,142 149,171 150,194 164,196 180,166 189,122 189,138 201,135 212,142 203,172 205,195 220,191 236,155 245,124 238,161 236,190 248,197 266,180 285,139 283,123 264,132 261,146 281,168 277,190 261,201 255,191 274,179 297,162 319,109 334,51 331,37 319,57 302,131 293,198 308,154 326,129 339,132 334,173 338,197 354,193 370,164'),
+  samples('468,80 479,51 465,36 435,53 410,95 395,150 402,187 425,201 452,191 482,156 504,95 512,41 502,41 489,78 470,166 466,201 479,160 500,133 511,135 505,175 508,196 526,189 540,155 554,130 537,147 534,182 546,199 565,192 575,163 569,139 554,131 569,145 592,135 601,127 594,163 593,191 608,196 626,171 640,127 634,167 636,193 651,196 669,166 679,125 678,139 691,134 698,142 692,171 696,193 712,195 734,167 741,141 732,132 716,145 713,169 724,193 746,183'),
+  samples('249,91 251,96 253,100'),
+  samples('746,183 732,219 663,241 501,250 312,249 147,256 28,247')
 ];
-const widths=[13,8,10,5];
+const widths=[11,11,10,5];
 const ctx=canvas.getContext('2d'),paper=sketch.getContext('2d');
 let wordBox,homeBox,greetingLine;
 function fitCanvas(el,width,height,logicalWidth,logicalHeight){
